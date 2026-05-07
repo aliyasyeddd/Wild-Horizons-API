@@ -29,3 +29,14 @@ because accessing a database is an async process.
 Remember the HTTP protocol demands we send a string, not an array of objects 
 
 When sending data, specifying the content type or MIME type is important.
+
+What req.headers is then is an object which holds all incoming request
+headers as key value pairs and under host which is what we're using right
+here we've got localhost eight thousand which is exactly what we've got here.
+So by saying req.headers dot host we're getting access to the base URL
+and the URL constructor can put this information together and give us a full
+URL object which is what we need.
+
+the path name stays constant. It strips the query strings away and just gives us the relative URL.
+
+And by default, browsers enforce a same origin policy. And this means that a request can only be made to the same protocol, domain, and port as the one serving the web page.
